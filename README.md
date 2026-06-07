@@ -46,6 +46,10 @@ npx skills add coreyhaines31/marketingskills@marketing-ideas -g -y
 # AI Building
 npx skills add anthropics/skills@mcp-builder -g -y
 npx skills add anthropics/skills@claude-api -g -y
+
+# Orchestration
+npx skills add wshobson/agents@workflow-orchestration-patterns -g -y
+npx skills add qodex-ai/ai-agent-skills@multi-agent-orchestration -g -y
 ```
 
 > **Note:** You need Claude Code installed (`npm install -g @anthropic-ai/claude-code`) and `npx skills add` allowed in your global settings. Add this to `~/.claude/settings.json` under `permissions.allow`:
@@ -111,6 +115,13 @@ npx skills add anthropics/skills@claude-api -g -y
 |---|---|---|
 | `mcp-builder` | anthropics/skills | Build MCP servers to extend Claude's capabilities |
 | `claude-api` | anthropics/skills | Claude API reference — models, pricing, tool use, streaming |
+
+### Orchestration
+
+| Skill | Source | What it does |
+|---|---|---|
+| `workflow-orchestration-patterns` | wshobson/agents | Patterns for chaining agents, tasks, and multi-step workflows |
+| `multi-agent-orchestration` | qodex-ai/ai-agent-skills | Multi-agent coordination, delegation, and parallel execution |
 
 ---
 

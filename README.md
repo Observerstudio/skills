@@ -50,6 +50,9 @@ npx skills add anthropics/skills@claude-api -g -y
 # Orchestration
 npx skills add wshobson/agents@workflow-orchestration-patterns -g -y
 npx skills add qodex-ai/ai-agent-skills@multi-agent-orchestration -g -y
+
+# Spec
+uv tool install specify-cli --from git+https://github.com/github/spec-kit.git@v0.9.5
 ```
 
 > **Note:** You need Claude Code installed (`npm install -g @anthropic-ai/claude-code`) and `npx skills add` allowed in your global settings. Add this to `~/.claude/settings.json` under `permissions.allow`:
@@ -122,6 +125,17 @@ npx skills add qodex-ai/ai-agent-skills@multi-agent-orchestration -g -y
 |---|---|---|
 | `workflow-orchestration-patterns` | wshobson/agents | Patterns for chaining agents, tasks, and multi-step workflows |
 | `multi-agent-orchestration` | qodex-ai/ai-agent-skills | Multi-agent coordination, delegation, and parallel execution |
+
+### Spec
+
+| Tool | Version | What it does |
+|---|---|---|
+| `specify-cli` | v0.9.5 | GitHub spec-kit CLI for writing and managing specs |
+
+Install via:
+```bash
+uv tool install specify-cli --from git+https://github.com/github/spec-kit.git@v0.9.5
+```
 
 ---
 
